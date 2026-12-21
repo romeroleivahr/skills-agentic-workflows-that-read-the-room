@@ -20,6 +20,7 @@ network:
     - copilot
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit: true
   web-fetch: {}
@@ -37,8 +38,9 @@ Read `notes/mona-notes.md` and `site/content/github-info.md`. Then use the web-f
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
-Update `site/content/github-info.md` only when those official sources contain a timely, practical update that improves the page for developers. Keep summaries short, preserve the existing editorial angle, and link to the specific source for every update drawn from the Blog or Changelog. Do not invent details or repeat information already on the page.
+Update `site/content/github-info.md` only when those sources contain a timely, practical update that improves the page for developers. Keep summaries short, preserve the existing editorial angle, and link to the specific source for every update drawn from the GitHub Blog, Changelog, or Awesome Copilot workflows. Do not invent details or repeat information already on the page.
 
 If a source or required repository file cannot be read, use `report_incomplete` rather than guessing. If there is no useful new information, or the page needs no change, use `noop` with a brief reason.
 
