@@ -9,6 +9,7 @@ on:
 permissions:
   contents: read
   pull-requests: read
+  copilot-requests: write
 checkout: {}
 engine:
   id: copilot
